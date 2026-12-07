@@ -1,3 +1,11 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/kbSRU>
+
+==
+
 This is an experimental SRU interface for SOLR / Lucene.
 
 Here are the specs, http://www.loc.gov/standards/sru/
